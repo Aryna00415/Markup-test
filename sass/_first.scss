@@ -1,12 +1,12 @@
-.first_container {
+.first_container,
+ .second_container{
     display: flex;
     flex-direction: column;
     width: 273px;
-      height: 294px;
+    height: 294px;
     background-color: #65E4A3;
     border-radius: 6%;
     color: white;
-
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 
     .header {
@@ -24,7 +24,7 @@
         }
     }
 
-    .first_section {
+    .first_section,.second_section {
         display: flex;
         align-items: flex-end;
         flex-direction: column;
@@ -34,7 +34,7 @@
 
             font-size: 25px;
             font-weight: bold;
-            padding-top: 8%;
+           padding-top: 4%;
             padding-right: 7%;
             letter-spacing: 1px;
         }
