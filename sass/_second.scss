@@ -1,0 +1,41 @@
+.second_container {
+    background-color: white;
+    color: #8d8a8a;
+
+    .header {
+        margin-top: 14%;
+
+        img {
+            width: 16%;
+        }
+    }
+
+    .second_section {
+        .mark {
+            width: 12%;
+        }
+
+        .requirements {
+            padding-top: 7%;
+        }
+
+        .list {
+            padding-top: 3%;
+            padding-bottom: 8%;
+        }
+
+
+
+        .list li {
+            gap: 2%;
+        }
+
+        // .list li::before {
+
+        //     content: "○";
+        //     margin-right: 8px;
+
+        // }
+
+    }
+}

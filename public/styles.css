@@ -19,7 +19,8 @@ body {
   width: 100%;
 }
 
-.first_container {
+.first_container,
+.second_container {
   display: flex;
   flex-direction: column;
   width: 273px;
@@ -29,47 +30,86 @@ body {
   color: white;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
-.first_container .header {
+.first_container .header,
+.second_container .header {
   display: flex;
   margin-top: 13%;
   gap: 42px;
   justify-content: center;
 }
-.first_container .header img {
+.first_container .header img,
+.second_container .header img {
   width: 20%;
 }
-.first_container .header .level {
+.first_container .header .level,
+.second_container .header .level {
   font-size: 37px;
 }
-.first_container .first_section {
+.first_container .first_section, .first_container .second_section,
+.second_container .first_section,
+.second_container .second_section {
   display: flex;
   align-items: flex-end;
   flex-direction: column;
 }
-.first_container .first_section .requirements {
+.first_container .first_section .requirements, .first_container .second_section .requirements,
+.second_container .first_section .requirements,
+.second_container .second_section .requirements {
   font-size: 25px;
   font-weight: bold;
-  padding-top: 8%;
+  padding-top: 4%;
   padding-right: 7%;
   letter-spacing: 1px;
 }
-.first_container .first_section .mark {
+.first_container .first_section .mark, .first_container .second_section .mark,
+.second_container .first_section .mark,
+.second_container .second_section .mark {
   width: 8%;
 }
-.first_container .first_section .annual {
+.first_container .first_section .annual, .first_container .second_section .annual,
+.second_container .first_section .annual,
+.second_container .second_section .annual {
   font-size: 14px;
   padding-right: 9%;
 }
-.first_container .first_section .list {
+.first_container .first_section .list, .first_container .second_section .list,
+.second_container .first_section .list,
+.second_container .second_section .list {
   list-style: none;
   padding: 0;
   margin: 0 0 15px 0;
 }
-.first_container .first_section .list li {
+.first_container .first_section .list li, .first_container .second_section .list li,
+.second_container .first_section .list li,
+.second_container .second_section .list li {
   display: flex;
   font-size: 16px;
   gap: 7%;
   justify-content: flex-end;
   padding: 6px 0;
   padding-right: 9%;
+}
+
+.second_container {
+  background-color: white;
+  color: #8d8a8a;
+}
+.second_container .header {
+  margin-top: 14%;
+}
+.second_container .header img {
+  width: 16%;
+}
+.second_container .second_section .mark {
+  width: 12%;
+}
+.second_container .second_section .requirements {
+  padding-top: 7%;
+}
+.second_container .second_section .list {
+  padding-top: 3%;
+  padding-bottom: 8%;
+}
+.second_container .second_section .list li {
+  gap: 2%;
 }/*# sourceMappingURL=styles.css.map */
